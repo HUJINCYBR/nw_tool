@@ -1,0 +1,10 @@
+{
+    "version":  "2.1.5",
+    "package":  "NW_ManageTools_20261216.zip",
+    "size":  22942221,
+    "sha256":  "494a5d22181f4258f990ca552e8c30e9646e17476da9c3c762cc3cf3589caead",
+    "notes":  "修复已知问题",
+    "publishedAt":  "2026-12-16",
+    "force":  false,
+    "packageUrl":  "https://github.com/HUJINCYBR/nw_tool/releases/download/v2.1.5/NW_ManageTools_20261216.zip"
+}
